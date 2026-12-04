@@ -196,3 +196,9 @@ footer .f-links { display: flex; gap: 18px; justify-content: center; margin-top:
   background: rgba(34, 211, 238, .1); border: 1px solid rgba(34, 211, 238, .3);
 }
 .two-col .panel + .panel { margin-top: 0; }
+
+/* ----- Centres d'intérêt & carte ----- */
+.interests { display: flex; flex-wrap: wrap; gap: 10px; }
+.interests span { background: var(--card); border: 1px solid var(--border); border-radius: 999px; padding: 9px 18px; font-weight: 600; }
+.interests span::before { content: "▹ "; color: var(--accent); }
+.map-frame { width: 100%; height: 320px; border: 1px solid var(--border); border-radius: 10px; margin-top: 12px; display: block; }
