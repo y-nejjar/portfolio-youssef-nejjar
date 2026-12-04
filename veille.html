@@ -20,7 +20,7 @@
 </header>
 <main id="contenu">
 
-<section>
+<section class="page-head">
   <p class="prompt">~/portfolio $ cat veille.md</p>
   <h1>Veille <span class="gradient">technologique</span></h1>
   <div class="panel" style="margin-top:24px">
@@ -30,7 +30,7 @@
 </section>
 
 <section>
-  <h2>Méthode et outils</h2>
+  <h2 class="title">Méthode et outils</h2>
   <div class="skills">
     <div class="skill"><strong>Alertes</strong><span>Google Alertes sur des mots-clés ciblés</span></div>
     <div class="skill"><strong>Réseaux</strong><span>LinkedIn, newsletters, chaînes YouTube tech</span></div>
@@ -39,18 +39,23 @@
 </section>
 
 <section>
-  <h2>Articles et synthèses</h2>
+  <h2 class="title">Articles et synthèses</h2>
   <div class="pdf-placeholder">Mes articles seront ajoutés au fil de ma veille.</div>
 </section>
 
 </main>
 <footer>
-  <p>© 2026 Youssef Nejjar – Portfolio BTS SIO</p>
+  <p><strong>© Youssef Nejjar · Portfolio BTS SIO</strong></p>
+  <p class="small">2026 Tous droits réservés.</p>
   <div class="f-links">
     <a href="index.html">Retour à l'accueil</a>
     <a href="mailto:youssefnejjar33@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/ynejjar/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </footer>
+<a href="#" class="to-top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+  (function(){var b=document.querySelector('.to-top');function t(){b.classList.toggle('show',window.scrollY>300);}window.addEventListener('scroll',t);t();})();
+</script>
 </body>
 </html>

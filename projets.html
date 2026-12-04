@@ -20,7 +20,7 @@
 </header>
 <main id="contenu">
 
-<section>
+<section class="page-head">
   <p class="prompt">~/portfolio $ cat epreuve-e5.md</p>
   <h1>Épreuve <span class="gradient">E5</span></h1>
   <p class="lead">L'épreuve E5 vise à évaluer la capacité du candidat à répondre aux besoins d'une organisation en concevant, déployant et maintenant des solutions d'infrastructure réseau et système.</p>
@@ -33,7 +33,7 @@
 </section>
 
 <section>
-  <h2>Réalisations en cours de formation</h2>
+  <h2 class="title">Réalisations en cours de formation</h2>
   <p class="lead">Travaux pratiques et missions réalisés au cours du BTS SIO.</p>
   <div class="grid">
     <article class="card">
@@ -48,12 +48,12 @@
 </section>
 
 <section>
-  <h2>Réalisations en milieu professionnel</h2>
+  <h2 class="title">Réalisations en milieu professionnel</h2>
   <div class="pdf-placeholder">Stage prévu du 24 mai au 25 juin 2027</div>
 </section>
 
 <section>
-  <h2>Projets personnels</h2>
+  <h2 class="title">Projets personnels</h2>
   <div class="grid">
     <article class="card">
   <div class="visual">z/OS</div>
@@ -70,12 +70,17 @@
 
 </main>
 <footer>
-  <p>© 2026 Youssef Nejjar – Portfolio BTS SIO</p>
+  <p><strong>© Youssef Nejjar · Portfolio BTS SIO</strong></p>
+  <p class="small">2026 Tous droits réservés.</p>
   <div class="f-links">
     <a href="index.html">Retour à l'accueil</a>
     <a href="mailto:youssefnejjar33@gmail.com">Email</a>
     <a href="https://www.linkedin.com/in/ynejjar/" target="_blank" rel="noopener">LinkedIn</a>
   </div>
 </footer>
+<a href="#" class="to-top" aria-label="Remonter en haut de la page">↑</a>
+<script>
+  (function(){var b=document.querySelector('.to-top');function t(){b.classList.toggle('show',window.scrollY>300);}window.addEventListener('scroll',t);t();})();
+</script>
 </body>
 </html>
