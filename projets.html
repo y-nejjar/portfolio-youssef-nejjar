@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projets | Youssef Nejjar</title>
+  <meta name="description" content="Portfolio de Youssef Nejjar, étudiant en BTS SIO orienté réseaux et systèmes. Recherche un stage en mai 2027 puis une alternance dès septembre 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">YN<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="experience.html">Expérience</a>
+        <a href="projets.html" class="active">Projets</a>
+        <a href="competences.html">Compétences</a>
+        <a href="formation.html">Formation</a>
+        <a href="contact.html" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section page" id="projets">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2>Projets</h2>
+        </div>
+
+        <h3 class="subhead reveal">Labs réseau et système</h3>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg>
+            </div>
+            <h4>Réseaux sous Cisco Packet Tracer</h4>
+            <p>Conception et simulation de petits réseaux en cours : câblage, adressage IP, configuration de base des équipements et tests de connectivité.</p>
+            <div class="tags"><span>Packet Tracer</span><span>Adressage IP</span><span>Cisco</span></div>
+            <span class="card__status">En apprentissage</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><rect x="6" y="7" width="5" height="6" rx="1"/><rect x="13" y="7" width="5" height="6" rx="1"/></svg>
+            </div>
+            <h4>Virtualisation</h4>
+            <p>Création et installation de machines virtuelles pour tester des systèmes d'exploitation dans un environnement isolé, sans toucher au poste principal.</p>
+            <div class="tags"><span>Machines virtuelles</span><span>Installation d'OS</span></div>
+            <span class="card__status">En apprentissage</span>
+          </article>
+        </div>
+
+        <h3 class="subhead reveal">Projets web</h3>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18M3 12h18"/></svg>
+            </div>
+            <h4>Taraji Fans</h4>
+            <p>Projet de groupe : site de supporters de l'Espérance Sportive de Tunis. Rédaction du cahier des charges et de la maquette, puis développement avec comptes utilisateurs et commentaires.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>Travail d'équipe</span></div>
+            <span class="card__status">En cours</span>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="16" r="4"/><circle cx="18" cy="16" r="4"/><path d="M6 16l4-8h5l3 8M10 8h-2M14 8l-2 8"/></svg>
+            </div>
+            <h4>Rustine</h4>
+            <p>Projet individuel : site d'un atelier vélo fictif. Wireframes PC et mobile, cahier des charges, puis une version 2 en PHP et MySQL avec une architecture MVC faite main et un espace administrateur.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>MVC</span><span>XAMPP</span></div>
+            <span class="card__status">En cours</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <div class="container next">
+      <a href="competences.html" class="next__link"><span>Page suivante</span>Compétences <b>→</b></a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Youssef Nejjar · Site codé en HTML, CSS et JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

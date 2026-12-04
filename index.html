@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youssef Nejjar | Étudiant BTS SIO, réseaux et systèmes</title>
+  <meta name="description" content="Portfolio de Youssef Nejjar, étudiant en BTS SIO orienté réseaux et systèmes. Recherche un stage en mai 2027 puis une alternance dès septembre 2027.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="nav__logo">YN<span>.</span></a>
+      <button class="nav__toggle" id="navToggle" aria-label="Ouvrir le menu"><span></span><span></span></button>
+      <nav class="nav__links" id="navLinks">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="experience.html">Expérience</a>
+        <a href="projets.html">Projets</a>
+        <a href="competences.html">Compétences</a>
+        <a href="formation.html">Formation</a>
+        <a href="contact.html" class="btn btn--small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero__glow"></div>
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <p class="hero__badge"><span class="dot"></span> Disponible pour un stage et une alternance</p>
+          <h1>Youssef <span class="accent">Nejjar</span></h1>
+          <p class="hero__role">Étudiant en BTS SIO, orienté <strong>réseaux et systèmes</strong></p>
+          <p class="hero__pitch">Déjà passé par le support et la maintenance informatique au ministère des Armées, je construis mes bases en infrastructure et je cherche une entreprise pour progresser sur le terrain.</p>
+
+          <div class="hero__search">
+            <div class="search-card">
+              <span class="search-card__label">Stage</span>
+              <strong>24 mai au 25 juin 2027</strong>
+              <small>5 semaines, non rémunéré</small>
+            </div>
+            <div class="search-card">
+              <span class="search-card__label">Alternance</span>
+              <strong>Dès septembre 2027</strong>
+              <small>2e année de BTS SIO, rythme adaptable</small>
+            </div>
+          </div>
+
+          <div class="hero__cta">
+            <a href="contact.html" class="btn">Me contacter</a>
+            <a href="assets/CV_Youssef_Nejjar.pdf" class="btn btn--ghost" download>Télécharger mon CV</a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="avatar">
+            <img src="assets/photo.jpg" alt="Photo de Youssef Nejjar">
+          </div>
+          <div class="terminal">
+            <div class="terminal__bar"><i></i><i></i><i></i><span>youssef@portfolio</span></div>
+            <pre><span class="t-prompt">$</span> whoami
+youssef_nejjar
+<span class="t-prompt">$</span> cat objectif.txt
+stage → alternance → admin sys/réseau
+<span class="t-prompt">$</span> ping entreprise
+<span class="t-ok">en attente de réponse...</span><span class="cursor">▋</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section class="section">
+      <div class="container">
+        <div class="shortcuts">
+          <a href="apropos.html" class="shortcut reveal"><span class="section__num">01</span><h3>À propos</h3><p>Mon parcours et ce que je recherche.</p><b>→</b></a>
+          <a href="experience.html" class="shortcut reveal"><span class="section__num">02</span><h3>Expérience</h3><p>Ministère des Armées, Monoprix, McDonald's.</p><b>→</b></a>
+          <a href="projets.html" class="shortcut reveal"><span class="section__num">03</span><h3>Projets</h3><p>Labs réseau, virtualisation et sites web.</p><b>→</b></a>
+          <a href="competences.html" class="shortcut reveal"><span class="section__num">04</span><h3>Compétences</h3><p>Support, réseaux et systèmes, développement.</p><b>→</b></a>
+          <a href="formation.html" class="shortcut reveal"><span class="section__num">05</span><h3>Formation</h3><p>BTS SIO, BTS CIEL, bac STI2D.</p><b>→</b></a>
+          <a href="contact.html" class="shortcut shortcut--accent reveal"><span class="section__num">06</span><h3>Contact</h3><p>Email, téléphone, LinkedIn, GitHub et CV.</p><b>→</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Youssef Nejjar · Site codé en HTML, CSS et JavaScript</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
